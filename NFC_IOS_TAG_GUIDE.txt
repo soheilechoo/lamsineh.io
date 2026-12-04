@@ -1,0 +1,20 @@
+راهنمای نوشتن کارت NFC برای استفاده وب در iPhone
+
+مهم: این روش به دلیل محدودیت Safari، اعلان سیستمی iOS را حذف نمی‌کند.
+
+نوع رکورد:
+NDEF URI (Website URL)
+
+فرمت آدرس:
+https://YOUR-DOMAIN.example/?card=NUMBER
+
+نمونه:
+کارت 1   https://YOUR-DOMAIN.example/?card=1
+کارت 2   https://YOUR-DOMAIN.example/?card=2
+کارت 3   https://YOUR-DOMAIN.example/?card=3
+...
+کارت 100 https://YOUR-DOMAIN.example/?card=100
+
+به جای YOUR-DOMAIN.example دامنه واقعی سایت را قرار دهید.
+
+نکته: تگ باید قابل نوشتن و دارای فضای کافی برای ذخیره URL باشد. برای هر کارت، URL همان شماره کارت چاپ/ثبت شود. از NDEF Text صرفاً عددی برای مسیر iPhone استفاده نکنید؛ iOS Background Tag Reading برای باز کردن Safari به رکورد URI/URL نیاز دارد.

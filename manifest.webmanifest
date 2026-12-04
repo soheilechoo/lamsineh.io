@@ -1,0 +1,11 @@
+{
+  "name": "لمسینه | Lamsineh",
+  "short_name": "لمسینه",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fff9ef",
+  "theme_color": "#fff9ef",
+  "icons": [{"src":"assets/images/lamisene-logo.png","sizes":"any","type":"image/png"}]
+}
